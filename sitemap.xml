@@ -7,6 +7,51 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.moviesearch.online/data/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/akshare-a-share-history-csv.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/bambu-lab-filament-price-history.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/bol-com-prijshistorie.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/linkedin-profile-urls-to-csv.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/shopify-product-export-variants.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/vk-groups-search-public-urls.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/website-email-extractor-source-review.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.moviesearch.online/data/workable-jobs-weekly-export.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://www.moviesearch.online/tools/ai-answer-generator</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
